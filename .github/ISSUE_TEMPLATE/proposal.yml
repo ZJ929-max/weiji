@@ -1,0 +1,68 @@
+name: 提交一条想法
+description: 把你还没做完的想法写下来。先读一遍宣言，再提交。
+title: "[想法] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里收的是还没做完的东西，不要求完整，也不要求“够好”。
+        但请写清一条**最小下一步**，否则它只是抒情。
+
+  - type: input
+    id: title
+    attributes:
+      label: 标题
+      placeholder: 一句话给这条想法起个名字
+    validations:
+      required: true
+
+  - type: textarea
+    id: one_line
+    attributes:
+      label: 一句话
+      description: 它到底要让什么变得不同？
+      placeholder: 给……一个……的办法。
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么值得做
+      description: 它解决的是谁的什么问题？为什么现在？
+    validations:
+      required: true
+
+  - type: textarea
+    id: next
+    attributes:
+      label: 最小下一步
+      description: 一个人在一个月内能开始的一件事。
+    validations:
+      required: true
+
+  - type: textarea
+    id: risks
+    attributes:
+      label: 可能会死在哪
+      description: 至少写一个你知道的坑。
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: 来源 / 署名
+      description: 你的名字或主页；如果想法来自别人的作品，请写明来源和许可。
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: 提交约定
+      options:
+        - label: 我同意这条想法以 CC BY-SA 4.0 开放，并确认内容是我自己写的或已获得允许。
+          required: true
+        - label: 我知道这里不保证想法会被实现，也不保证会被收录。
+          required: true

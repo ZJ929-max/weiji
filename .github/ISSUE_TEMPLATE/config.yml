@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 先读宣言
+    url: https://github.com/ZJ929-max/weiji/blob/main/MANIFESTO.md
+    about: 为什么把想法公开，以及这里的六条原则。
+  - name: 关于本站
+    url: https://github.com/ZJ929-max/weiji/blob/main/about.html
+    about: 许可、引用格式与贡献方式。

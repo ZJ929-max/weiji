@@ -1,0 +1,55 @@
+name: 认领一条想法
+description: 公开说“我在做”，并留下第一步。不需要许可，也不获得排他所有权。
+title: "[认领] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        谢谢你愿意接。认领不是所有权转让，也不排除别人用另一种方式实现同一条想法。
+        维护者会把你加到想法页上；一个月后请回来更新一次进度。
+
+  - type: input
+    id: idea
+    attributes:
+      label: 想法编号或链接
+      description: 例如 #003 伴星，或想法页的链接。
+      placeholder: "#003 伴星"
+    validations:
+      required: true
+
+  - type: input
+    id: who
+    attributes:
+      label: 你的名字或主页
+      description: 想被怎么称呼，以及一个可访问的主页（可选）。
+      placeholder: "@handle / https://..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: plan
+    attributes:
+      label: 你准备怎么做
+      description: 一两句话即可，不需要完整方案。
+      placeholder: 我想先用 …… 做一个最小版本。
+    validations:
+      required: true
+
+  - type: input
+    id: first
+    attributes:
+      label: 第一步和预计时间
+      description: 越小越好。比如“两周内跑通一个 demo”。
+      placeholder: "两周内：……"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: 认领约定
+      options:
+        - label: 我知道认领不是所有权转让，也不会阻止别人用不同方式实现同一条想法。
+          required: true
+        - label: 我会在一个月内回来更新一次进度；如果放弃，也会留下记录。
+          required: true

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>想法 · 未济</title>
+  <meta name="description" content="一条还没做完的想法。">
+  <meta name="theme-color" content="#f6f1e7">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/config.js" defer></script>
+  <script src="assets/common.js" defer></script>
+  <script src="assets/md.js" defer></script>
+  <script src="assets/idea.js" defer></script>
+</head>
+<body class="page-paper page-idea">
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header" id="site-header">
+    <a class="brand" href="index.html" aria-label="未济，回到首页">
+      <span class="brand__seal" aria-hidden="true">未</span>
+      <span class="brand__word">未济<span class="brand__latin">WEIJI</span></span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="打开导航" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="主导航">
+      <a href="index.html#ideas">想法</a>
+      <a href="manifesto.html">宣言</a>
+      <a href="about.html">关于</a>
+      <a class="nav-github" data-repo-link href="#" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main" class="idea-page">
+    <p class="loading-note" id="idea-loading">正在取回这条想法……</p>
+    <noscript>
+      <p class="loading-note">这条想法需要 JavaScript 才能排版。你可以在 <a href="https://github.com/ZJ929-max/weiji/tree/main/ideas">GitHub 的 ideas/ 目录</a>里直接读原文。</p>
+    </noscript>
+
+    <article id="idea-article" hidden>
+      <header class="idea-head">
+        <div class="idea-head__meta">
+          <span class="idea-number" id="idea-number">#001</span>
+          <span id="idea-status"></span>
+        </div>
+        <h1 id="idea-title"></h1>
+        <p class="idea-en" id="idea-en"></p>
+        <p class="idea-summary" id="idea-summary"></p>
+        <div class="idea-tags" id="idea-tags"></div>
+      </header>
+
+      <div class="idea-layout">
+        <div class="idea-main">
+          <div class="idea-body prose" id="idea-body"></div>
+
+          <div class="idea-end" id="idea-end">
+            <p class="idea-end__note" id="idea-end-note">这一条还没有被认领。如果你准备动手，留下名字和第一步。</p>
+            <div class="idea-end__actions">
+              <a class="button button--solid" id="claim-link" href="#" target="_blank" rel="noopener">认领这条想法</a>
+              <a class="text-link" id="edit-link" href="#" target="_blank" rel="noopener">在 GitHub 上编辑</a>
+            </div>
+          </div>
+
+          <nav class="idea-pager" id="idea-pager" aria-label="想法导航"></nav>
+        </div>
+
+        <aside class="idea-aside" aria-label="想法信息">
+          <div class="aside-card aside-card--next">
+            <p class="aside-label">最小下一步</p>
+            <p id="idea-next"></p>
+          </div>
+
+          <dl class="idea-facts">
+            <div><dt>编号</dt><dd id="fact-number"></dd></div>
+            <div><dt>状态</dt><dd id="fact-status"></dd></div>
+            <div><dt>首次写于</dt><dd id="fact-created"></dd></div>
+            <div><dt>最后更新</dt><dd id="fact-updated"></dd></div>
+            <div><dt>阅读</dt><dd id="fact-reading">—</dd></div>
+            <div><dt>来源</dt><dd id="fact-source"></dd></div>
+            <div><dt>许可</dt><dd>CC BY-SA 4.0</dd></div>
+          </dl>
+
+          <button class="copy-button" id="copy-citation" type="button">复制引用格式</button>
+          <p class="copy-feedback" id="copy-feedback" role="status"></p>
+
+          <div class="aside-card aside-card--risk">
+            <p class="aside-label">可能会死在哪</p>
+            <ul id="idea-risks"></ul>
+          </div>
+
+          <a class="aside-back" href="index.html#ideas">← 回到想法索引</a>
+        </aside>
+      </div>
+    </article>
+
+    <section class="notfound" id="idea-notfound" hidden>
+      <p class="eyebrow">404</p>
+      <h1>这条想法还没被写下来。</h1>
+      <p>可能是链接过期，也可能它还在某个人的笔记里。</p>
+      <a class="button button--solid" href="index.html#ideas">回到想法索引</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="brand__seal" aria-hidden="true">未</span>
+        <div><p>未济</p><p>一个未完成想法的开源档案</p></div>
+      </div>
+      <nav class="footer__nav" aria-label="页脚导航">
+        <a href="index.html#ideas">想法</a>
+        <a href="manifesto.html">宣言</a>
+        <a href="about.html">关于</a>
+        <a data-repo-link href="#" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+      <p class="footer__license">文字 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-SA 4.0</a> · 代码 <a href="https://opensource.org/license/mit" target="_blank" rel="noopener">MIT</a></p>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> ZJ929-max</span>
+      <span>没有统计，没有 Cookie，没有登录。</span>
+    </div>
+  </footer>
+</body>
+</html>

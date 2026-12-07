@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="未济">
+  <rect width="64" height="64" rx="5" fill="#b23a2e"/>
+  <g fill="none" stroke="#f6f1e7" stroke-width="4.6" stroke-linecap="square">
+    <path d="M32 13v38"/>
+    <path d="M18 23h28"/>
+    <path d="M21 33h22"/>
+    <path d="M32 33 19 51"/>
+    <path d="M32 33 45 51"/>
+  </g>
+</svg>

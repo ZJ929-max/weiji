@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "updated": "2026-12-07",
+  "ideas": [
+    {
+      "number": 1,
+      "slug": "open-idea-protocol",
+      "title": "想法公地",
+      "en": "Open Idea Protocol",
+      "summary": "把想法从私人笔记里拿出来，放进一个带时间戳、可引用、可认领的公共档案。",
+      "status": "growing",
+      "tags": [
+        "协议",
+        "协作",
+        "开放"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "用这批想法跑三个月，记录每一次认领、实现和放弃，再决定要不要把它变成正式规范。",
+      "risks": [
+        "公开不等于有人接",
+        "认领可能烂尾",
+        "维护成本会随条目增加"
+      ],
+      "file": "ideas/001-open-idea-protocol.md",
+      "source": "本站自身",
+      "featured": true
+    },
+    {
+      "number": 2,
+      "slug": "blueprint-first",
+      "title": "蓝图优先",
+      "en": "Blueprint First",
+      "summary": "当“看起来像”越来越便宜，先把完整蓝图公开，别让一个四不像占住名字。",
+      "status": "seed",
+      "tags": [
+        "产品哲学",
+        "开放",
+        "反四不像"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "为站内每条想法补一段“如果只能做一件事”，作为蓝图的第一块砖。",
+      "risks": [
+        "蓝图被误读成承诺",
+        "大公司跑得更快",
+        "完美蓝图导致迟迟不动手"
+      ],
+      "file": "ideas/002-blueprint-first.md",
+      "source": "由这次建站的对话整理",
+      "featured": false
+    },
+    {
+      "number": 3,
+      "slug": "starpivot-companion",
+      "title": "伴星",
+      "en": "StarPivot Companion",
+      "summary": "在鸿蒙与 Android 自动化之间搭一座只做翻译、不碰权限的桥。",
+      "status": "growing",
+      "tags": [
+        "鸿蒙",
+        "自动化",
+        "兼容层"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "用 StarPivot 的 /v1/ping 与 /v1/shell 打通最小骨架，并迁移一个真实示例。",
+      "risks": [
+        "Binder 语义无法完整模拟",
+        "后台冻结导致服务不可用",
+        "兼容被误读成等同"
+      ],
+      "file": "ideas/003-starpivot-companion.md",
+      "source": "工作区 projects/companion 草稿",
+      "featured": false
+    },
+    {
+      "number": 4,
+      "slug": "alpha-9-worldline",
+      "title": "星象下的众生",
+      "en": "The Multitude Under the Stars",
+      "summary": "把一条架空世界线当作公共写作空间：设定、年表、小人物故事全部开放，允许他人在同一宇宙里写。",
+      "status": "growing",
+      "tags": [
+        "世界构建",
+        "写作",
+        "公共正典"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "先公开主线导读、世界年表和一则小人物故事，再写清“正典/旁支/同人”的三层规则。",
+      "risks": [
+        "正典冲突",
+        "同人质量参差",
+        "设定过密劝退新读者"
+      ],
+      "file": "ideas/004-alpha-9-worldline.md",
+      "source": "工作区 projects/星象下的众生",
+      "featured": false
+    },
+    {
+      "number": 5,
+      "slug": "ke-yan-slow-forum",
+      "title": "刻言吧",
+      "en": "Ke Yan · A Slow Forum",
+      "summary": "一个不按热度排序、只按时间与主题生长的慢论坛；发帖叫“刻言”，编辑留痕，删除很难。",
+      "status": "seed",
+      "tags": [
+        "社区",
+        "慢互联网",
+        "讨论"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "用 GitHub Discussions 或一个静态页面做 30 天实验，招 10 个种子用户，月底编一期“刻言集”。",
+      "risks": [
+        "冷启动",
+        "审核成本",
+        "没有增长机制",
+        "容易变成小圈子"
+      ],
+      "file": "ideas/005-ke-yan-slow-forum.md",
+      "source": "工作区 projects/星象下的众生 · 刻言吧运营指南",
+      "featured": false
+    },
+    {
+      "number": 6,
+      "slug": "uncontaminated-second-opinion",
+      "title": "第二意见",
+      "en": "The Uncontaminated Second Opinion",
+      "summary": "当你在一个问题上绕不出来，向一个没有你上下文的外部智能要反例，而不是要答案。",
+      "status": "seed",
+      "tags": [
+        "思考工具",
+        "决策",
+        "反回音室"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "把提问模板固化成一页工具，连续试用 10 次，记录每次外部意见是否改变了决定。",
+      "risks": [
+        "外部智能没有你的上下文",
+        "它可能自信地错",
+        "把责任外包给另一个模型"
+      ],
+      "file": "ideas/006-uncontaminated-second-opinion.md",
+      "source": "工作区 docs/ask-web-deepseek.md",
+      "featured": false
+    },
+    {
+      "number": 7,
+      "slug": "idea-drought-flood",
+      "title": "创意旱涝",
+      "en": "Idea Drought, Idea Flood",
+      "summary": "把全球的想法集中起来，免费交给愿意完成它的人，解决有想法的人做不完、能做事的人没方向的错配。",
+      "status": "seed",
+      "tags": [
+        "创意",
+        "匹配",
+        "社区"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "先做一次人工配对实验：20 条想法、20 个愿意动手的人，不写代码。",
+      "risks": [
+        "冷启动",
+        "匹配质量",
+        "免费搭便车",
+        "和想法公地重复"
+      ],
+      "file": "ideas/007-idea-drought-flood.md",
+      "source": "2026-12-07 想法访谈",
+      "featured": false
+    },
+    {
+      "number": 8,
+      "slug": "continuum",
+      "title": "同频",
+      "en": "Continuum",
+      "summary": "不是把手机投到屏幕，而是让同一件事在手机、平板、电脑、车机之间连续地做完。",
+      "status": "seed",
+      "tags": [
+        "多端",
+        "协同",
+        "交互"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "先选一个杀手场景，做一次端到端演示，例如手机上没写完的文档在车机上继续。",
+      "risks": [
+        "场景太多变成投屏",
+        "系统级权限",
+        "跨设备延迟",
+        "厂商生态"
+      ],
+      "file": "ideas/008-continuum.md",
+      "source": "2026-12-07 想法访谈",
+      "featured": false
+    },
+    {
+      "number": 9,
+      "slug": "ai-for-humans",
+      "title": "像人一样",
+      "en": "Like a Person",
+      "summary": "不是更会聊天的助手，而是一个能像人一样交流、记得你、也敢不同意你的 AI。",
+      "status": "seed",
+      "tags": [
+        "人工智能",
+        "交流",
+        "关系"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "先做一个只在一个场景里“像人”的原型，例如每周一次的复盘对话，连续四周。",
+      "risks": [
+        "做成只会讨好的陪伴产品",
+        "记忆做不好变成假装记得",
+        "太像人反而模糊边界",
+        "商业化后棱角被磨平"
+      ],
+      "file": "ideas/009-ai-for-humans.md",
+      "source": "2026-12-07 想法访谈",
+      "featured": false
+    },
+    {
+      "number": 10,
+      "slug": "the-game",
+      "title": "着迷",
+      "en": "The Game",
+      "summary": "一款让人着迷的游戏，先不预设类型，只确定“着迷”来自哪里。",
+      "status": "seed",
+      "tags": [
+        "游戏",
+        "体验",
+        "待细化"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "先回答三个问题：着迷来自掌握、故事、创造，还是与人连接？",
+      "risks": [
+        "只有概念没有核心循环",
+        "内容成本",
+        "留存与伦理",
+        "玩法验证"
+      ],
+      "file": "ideas/010-the-game.md",
+      "source": "2026-12-07 想法访谈",
+      "featured": false
+    },
+    {
+      "number": 11,
+      "slug": "open-computer",
+      "title": "开源电脑",
+      "en": "Open Computer",
+      "summary": "从固件、系统到硬件设计都开放，能修、能升级、能真正属于你的个人电脑。",
+      "status": "seed",
+      "tags": [
+        "开源硬件",
+        "电脑",
+        "可维修"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "先写一份“纸面电脑”规格：固件、系统、模块、可维修性和无 blob 清单。",
+      "risks": [
+        "供应链",
+        "固件 blob",
+        "成本",
+        "生态兼容"
+      ],
+      "file": "ideas/011-open-computer.md",
+      "source": "2026-12-07 想法访谈",
+      "featured": false
+    },
+    {
+      "number": 12,
+      "slug": "uefi-rescue",
+      "title": "UEFI 救援",
+      "en": "Rescue in UEFI",
+      "summary": "把最小救援系统放进 UEFI 本身，硬盘坏了、系统起不来，开机仍然有一个能备份、联网、修复的环境。",
+      "status": "seed",
+      "tags": [
+        "UEFI",
+        "救援",
+        "系统"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "先做一个能从 UEFI shell 启动的最小 Linux 镜像，再谈把它放进固件。",
+      "risks": [
+        "固件容量",
+        "Secure Boot",
+        "硬件兼容",
+        "刷坏风险"
+      ],
+      "file": "ideas/012-uefi-rescue.md",
+      "source": "2026-12-07 想法访谈",
+      "featured": false
+    },
+    {
+      "number": 13,
+      "slug": "vent-cooled",
+      "title": "风口散热",
+      "en": "Vent-Cooled",
+      "summary": "把车机或计算单元放进空调风道，用整车热管理替代独立风扇。",
+      "status": "seed",
+      "tags": [
+        "车机",
+        "散热",
+        "工程"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "先做一次台架热测试：把开发板放进风道，测温度、冷凝和风阻。",
+      "risks": [
+        "冷凝水",
+        "风阻和噪音",
+        "冬季无冷风",
+        "保修与安全"
+      ],
+      "file": "ideas/013-vent-cooled.md",
+      "source": "2026-12-07 想法访谈",
+      "featured": false
+    },
+    {
+      "number": 14,
+      "slug": "blood-brain-barrier",
+      "title": "血脑屏障",
+      "en": "The Blood-Brain Barrier",
+      "summary": "把“长痛不如短痛”变成一个可公开讨论的递送与伦理问题，而不是一份操作方案。",
+      "status": "seed",
+      "tags": [
+        "神经科学",
+        "伦理",
+        "递送"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "先写一份问题清单：现有递送路径、失败模式、伦理审查、病人意愿，不做任何操作方案。",
+      "risks": [
+        "医学伦理",
+        "血脑屏障",
+        "安全与副作用",
+        "把复杂问题简化成口号"
+      ],
+      "file": "ideas/014-blood-brain-barrier.md",
+      "source": "2026-12-07 想法访谈",
+      "featured": false
+    },
+    {
+      "number": 15,
+      "slug": "windows-permissions",
+      "title": "Windows 权限",
+      "en": "Permissions for Windows",
+      "summary": "给 Windows 一个 Android 式的权限面板，按能力授权，而不是装了就全给。",
+      "status": "seed",
+      "tags": [
+        "Windows",
+        "权限",
+        "安全"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "先为一个应用做能力清单和一次授权弹窗原型，验证用户是否愿意用。",
+      "risks": [
+        "Windows 生态",
+        "驱动签名",
+        "用户摩擦",
+        "安全边界"
+      ],
+      "file": "ideas/015-windows-permissions.md",
+      "source": "2026-12-07 想法访谈",
+      "featured": false
+    },
+    {
+      "number": 16,
+      "slug": "plugin-permissions",
+      "title": "插件权限",
+      "en": "Plugin Permissions",
+      "summary": "在 DSH 里，插件不是装了就拥有全部权限；每个插件声明能力，宿主按需授予，用户可见可撤销。",
+      "status": "seed",
+      "tags": [
+        "DSH",
+        "插件",
+        "权限"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "先给 3 个现有插件写能力清单，再做一次越权测试。",
+      "risks": [
+        "插件兼容",
+        "权限粒度",
+        "宿主性能",
+        "用户理解成本"
+      ],
+      "file": "ideas/016-plugin-permissions.md",
+      "source": "2026-12-07 想法访谈",
+      "featured": false
+    },
+    {
+      "number": 17,
+      "slug": "personal-microserver",
+      "title": "个人微服务器",
+      "en": "Personal Microserver",
+      "summary": "一台放在家里的小机器，托管你的文件、照片、模型和自动化，默认只对你可见，能离线，能迁移。",
+      "status": "seed",
+      "tags": [
+        "个人服务器",
+        "隐私",
+        "数据"
+      ],
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "next": "先在一台旧笔记本上跑通文件、照片、笔记、模型四个服务，再考虑硬件。",
+      "risks": [
+        "运维",
+        "备份",
+        "远程访问安全",
+        "硬件成本"
+      ],
+      "file": "ideas/017-personal-microserver.md",
+      "source": "2026-12-07 想法访谈",
+      "featured": false
+    }
+  ]
+}

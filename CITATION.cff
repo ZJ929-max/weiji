@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "如果你在写作或研究中引用这些想法，请使用下面的信息。"
+title: "未济 · 一个未完成想法的开源档案"
+abstract: "一个公开的想法档案：先公开，再认领，最后留下实现记录。"
+authors:
+  - name: "ZJ929-max"
+year: 2026
+date-released: "2026-12-07"
+url: "https://github.com/ZJ929-max/weiji"
+repository-code: "https://github.com/ZJ929-max/weiji"
+license: "CC-BY-SA-4.0"
+keywords:
+  - open ideas
+  - unfinished ideas
+  - idea commons
+  - 开源想法

@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
+_site/
+*.log
+.shot.cmd
+.push-now.ps1
+.env
+.env.*
+!.env.example

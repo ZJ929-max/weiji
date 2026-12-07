@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="未济 · 想法不该死在笔记里">
+  <defs>
+    <radialGradient id="glow" cx="70%" cy="20%" r="60%">
+      <stop offset="0" stop-color="#d8c59a" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#121417" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grain" width="140" height="140" patternUnits="userSpaceOnUse">
+      <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/></filter>
+      <rect width="140" height="140" filter="url(#noise)" opacity=".05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="420" fill="#121417"/>
+  <rect width="1200" height="420" fill="url(#glow)"/>
+  <rect width="1200" height="420" fill="url(#grain)"/>
+
+  <g fill="#f6f1e7">
+    <circle cx="105" cy="52" r="1.5" opacity=".55"/>
+    <circle cx="190" cy="96" r="1" opacity=".3"/>
+    <circle cx="310" cy="48" r="1.2" opacity=".45"/>
+    <circle cx="430" cy="82" r="1" opacity=".28"/>
+    <circle cx="520" cy="38" r="1.4" opacity=".5"/>
+    <circle cx="690" cy="64" r="1" opacity=".35"/>
+    <circle cx="780" cy="112" r="1.2" opacity=".4"/>
+    <circle cx="930" cy="54" r="1.5" opacity=".5"/>
+    <circle cx="1090" cy="92" r="1" opacity=".3"/>
+    <circle cx="980" cy="210" r="1" opacity=".25"/>
+    <circle cx="1110" cy="320" r="1.2" opacity=".3"/>
+    <circle cx="840" cy="352" r="1" opacity=".22"/>
+    <circle cx="620" cy="382" r="1.2" opacity=".26"/>
+    <circle cx="470" cy="300" r="1" opacity=".2"/>
+    <circle cx="250" cy="348" r="1.1" opacity=".25"/>
+  </g>
+
+  <g stroke="#d8c59a" stroke-opacity=".18" stroke-width=".8" fill="none">
+    <path d="M812 72 848 58 886 62 926 76 970 102 1006 134 1042 160"/>
+  </g>
+  <g fill="#f6f1e7">
+    <circle cx="812" cy="72" r="1.6" opacity=".7"/>
+    <circle cx="848" cy="58" r="1.4" opacity=".6"/>
+    <circle cx="886" cy="62" r="1.5" opacity=".6"/>
+    <circle cx="926" cy="76" r="1.6" opacity=".7"/>
+    <circle cx="970" cy="102" r="1.4" opacity=".6"/>
+    <circle cx="1006" cy="134" r="1.5" opacity=".7"/>
+    <circle cx="1042" cy="160" r="1.6" opacity=".8"/>
+  </g>
+
+  <text x="1050" y="390" font-family="Georgia,serif" font-size="360" fill="none" stroke="#d8c59a" stroke-opacity=".06" text-anchor="middle">未</text>
+
+  <rect x="84" y="84" width="78" height="78" fill="#b23a2e" transform="rotate(-2.5 123 123)"/>
+  <text x="123" y="142" font-family="Georgia,serif" font-size="46" fill="#f6f1e7" text-anchor="middle">未</text>
+
+  <text x="196" y="146" font-family="Georgia,serif" font-size="86" fill="#f6f1e7" letter-spacing="8">未济</text>
+  <text x="198" y="184" font-family="Consolas,monospace" font-size="12" fill="#d8c59a" letter-spacing="6">WEIJI · OPEN IDEAS</text>
+
+  <text x="198" y="260" font-family="Georgia,serif" font-size="30" fill="#d8c59a">想法不该死在笔记里。</text>
+  <text x="198" y="300" font-family="Georgia,serif" font-size="17" fill="#f6f1e7" opacity=".55">一个未完成想法的开源档案 · 先公开，再认领，最后留下实现记录</text>
+
+  <line x1="84" y1="350" x2="1116" y2="350" stroke="#f6f1e7" stroke-opacity=".14"/>
+  <text x="84" y="378" font-family="Consolas,monospace" font-size="10" fill="#f6f1e7" opacity=".32" letter-spacing="3">ARCHIVE 001 — 2026</text>
+  <text x="1116" y="378" font-family="Consolas,monospace" font-size="10" fill="#f6f1e7" opacity=".32" letter-spacing="3" text-anchor="end">NO PRODUCT · NO TRACKING</text>
+</svg>
