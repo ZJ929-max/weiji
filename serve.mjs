@@ -2,6 +2,7 @@ import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { readIdeas, buildIndex } from "./scripts/lib.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT || 4173);
@@ -36,6 +37,18 @@ const server = http.createServer((req, res) => {
     const requestUrl = new URL(req.url || "/", "http://" + HOST);
     let pathname = decodeURIComponent(requestUrl.pathname);
     if (pathname === "/") pathname = "/index.html";
+
+    // The index is a generated view of ideas/*.md, not a database.
+    // Rebuild it on every request so local edits show up immediately.
+    if (pathname === "/data/ideas.json") {
+      const { ideas, errors } = readIdeas();
+      if (errors.length) {
+        send(res, 500, JSON.stringify({ error: errors }, null, 2), "application/json; charset=utf-8");
+        return;
+      }
+      send(res, 200, JSON.stringify(buildIndex(ideas), null, 2), "application/json; charset=utf-8");
+      return;
+    }
 
     const resolved = path.resolve(ROOT, "." + pathname);
     if (!resolved.startsWith(ROOT + path.sep) && resolved !== ROOT) {

@@ -18,6 +18,22 @@
     if (node) node.innerHTML = value == null ? "" : String(value);
   }
 
+  function renderVersions(markdown) {
+    var marker = "<!-- ai-version -->";
+    var index = markdown.indexOf(marker);
+    if (index === -1) return window.renderMarkdown(markdown);
+
+    var author = markdown.slice(0, index);
+    var ai = markdown.slice(index + marker.length);
+
+    return window.renderMarkdown(author) +
+      '<p class="version-note">下面是 AI 逻辑优化版，默认折叠；你只需要改上面的作者版。</p>' +
+      '<details class="ai-version">' +
+        '<summary><span>AI 逻辑优化版</span><small>默认折叠 · 点击展开</small></summary>' +
+        '<div class="prose">' + window.renderMarkdown(ai) + '</div>' +
+      '</details>';
+  }
+
   function showNotFound() {
     if (loading) loading.hidden = true;
     if (article) article.hidden = true;
@@ -103,7 +119,7 @@
       setHtml("idea-tags", (idea.tags || []).map(function (tag) {
         return "<span>" + W.escapeHtml(tag) + "</span>";
       }).join(""));
-      setHtml("idea-body", window.renderMarkdown(markdown));
+      setHtml("idea-body", renderVersions(markdown));
       setText("idea-next", idea.next);
       setText("fact-number", "#" + W.padNumber(idea.number));
       setHtml("fact-status", W.statusPill(idea.status));

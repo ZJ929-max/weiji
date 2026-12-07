@@ -20,5 +20,8 @@ jobs:
         with:
           node-version: 20
 
+      - name: Build idea index
+        run: node scripts/sync-ideas.mjs
+
       - name: Check ideas and index
         run: node scripts/check-ideas.mjs

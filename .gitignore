@@ -6,6 +6,8 @@ _site/
 *.log
 .shot.cmd
 .push-now.ps1
+.private/
+.update-push.ps1
 .env
 .env.*
 !.env.example

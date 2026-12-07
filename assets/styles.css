@@ -1484,6 +1484,54 @@ body.page-home .site-header.is-scrolled {
   border-bottom: 1px solid var(--line);
 }
 
+.version-note {
+  margin: 44px 0 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: .8rem;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.ai-version {
+  margin-top: 16px;
+  border: 1px solid var(--line);
+  background: var(--paper-3);
+}
+
+.ai-version > summary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+.ai-version > summary::-webkit-details-marker { display: none; }
+.ai-version > summary::after {
+  content: "＋";
+  flex: 0 0 auto;
+  color: var(--vermilion);
+  font-family: var(--sans);
+}
+.ai-version[open] > summary::after { content: "－"; }
+.ai-version > summary small {
+  margin-left: auto;
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: .08em;
+  color: var(--faint);
+}
+.ai-version .prose {
+  padding: 0 20px 20px;
+  opacity: .86;
+}
+.ai-version .prose h2 { font-size: 1.3rem; }
+
 .idea-aside {
   position: sticky;
   top: 104px;

@@ -54,7 +54,22 @@
 
 > 008 / 009 / 010 目前还是方向，正文里写了“还没想清楚”。等你补上第一个具体场景，再把它们从火种升级成可执行的蓝图。
 
-状态以 [`data/ideas.json`](data/ideas.json) 为准；每条想法也可以单独阅读，不需要注册。
+状态与列表由 `ideas/*.md` 自动生成；每条想法的正文直接读取原文件，不经过数据库。
+
+## 原文件、版本与索引
+
+`ideas/*.md` 是唯一的内容源。网页正文在打开时直接 `fetch` 这个文件，不走数据库，也不经过后台。
+
+每条想法正文可以用一行分隔：
+
+```markdown
+<!-- ai-version -->
+```
+
+- 上面的部分（作者原话 / 作者版）默认展开；
+- 下面的部分（AI 逻辑优化版）默认折叠在页面底部。
+
+`data/ideas.json` 只是从 frontmatter 生成的**索引缓存**，不是内容源，也不用手改。本地 `node serve.mjs` 会在每次请求时重新生成它；GitHub Actions 会在部署前重新生成它。你只需要改 `ideas/*.md`。
 
 ## 本地预览
 
@@ -101,7 +116,7 @@ git push -u origin main
 
 1. 复制 [`ideas/_template.md`](ideas/_template.md) 为 `ideas/007-your-idea-slug.md`。
 2. 填好 frontmatter 和正文；编号连续，slug 用英文小写连字符。
-3. 运行：
+3. 本地预览：`node serve.mjs` 会从 Markdown 动态生成索引，不需要手改 `data/ideas.json`。想跑校验时，先生成派生索引，再检查：
 
 ```bash
 node scripts/sync-ideas.mjs
@@ -120,7 +135,7 @@ node scripts/check-ideas.mjs
 ├── about.html              关于、许可、引用、贡献
 ├── 404.html
 ├── ideas/                  每条想法一个 Markdown 文件（内容源）
-├── data/ideas.json         站点索引（由 frontmatter 生成）
+├── data/ideas.json         自动生成的索引缓存（不是内容源，不用手改）
 ├── assets/                 样式、渲染器、交互、图标
 ├── scripts/                校验、同步索引、本地服务器
 ├── .github/                Pages 工作流、issue/PR 模板
