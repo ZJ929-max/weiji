@@ -8,6 +8,8 @@
 
 # 未济 · WEIJI
 
+> **English:** WEIJI — a public archive of unfinished ideas: timestamped, citable, claimable.
+
 > 一个未完成想法的开源档案。  
 > 想法不该死在笔记里。
 
