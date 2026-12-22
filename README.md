@@ -17,7 +17,7 @@
 
 - **在线浏览：[zj929-max.github.io/weiji](https://zj929-max.github.io/weiji/)**
 - 仓库：[github.com/ZJ929-max/weiji](https://github.com/ZJ929-max/weiji)
-- 许可：文字 [CC BY-SA 4.0](LICENSE-CONTENT)，代码 [MIT](LICENSE)
+- 许可：[MITNC-1.0（MIT + NO CLAUDE）](LICENSE)（文字与代码）；此前已发布的版本仍按原许可证提供
 
 ## 为什么
 
@@ -144,8 +144,8 @@ node scripts/check-ideas.mjs
 ├── MANIFESTO.md            宣言（文本版）
 ├── CONTRIBUTING.md
 ├── CODE_OF_CONDUCT.md
-├── LICENSE                 MIT（代码）
-└── LICENSE-CONTENT         CC BY-SA 4.0（文字）
+├── LICENSE                 MITNC-1.0（MIT + NO CLAUDE，文字与代码）
+└── LICENSE-CONTENT         旧文字许可证说明（指向 LICENSE）
 ```
 
 ## 元数据字段
@@ -191,13 +191,14 @@ node scripts/check-ideas.mjs
 
 ## 许可
 
-- 文字内容（想法、宣言、页面文案）：[CC BY-SA 4.0](LICENSE-CONTENT)
-- 代码（HTML / CSS / JavaScript / 脚本）：[MIT](LICENSE)
+- 文字内容（想法、宣言、页面文案）与代码（HTML / CSS / JavaScript / 脚本）：[MITNC-1.0（MIT + NO CLAUDE）](LICENSE)
+
+  此前已发布的版本仍按其当时的许可证（文字 CC BY-SA 4.0、代码 MIT）提供。
 
 许可保护的是表达，不是思想本身。你不需要获得许可才能按一条想法去做事；我们只是希望你在做的时候，留下一点来源。
 
 ## 原意条款（社区约定）
 
-CC BY-SA 4.0 允许商用和改写。我们不禁止商业化；但请保留每条想法的“不可让步”，注明这是衍生版，不要把它说成原版。不要把野的改成温顺的，把大的改成安全的，把有棱角的改成商业上可接受的。
+MITNC-1.0 允许商用和改写（Anthropic 及其关联方除外）。我们不禁止商业化；但请保留每条想法的“不可让步”，注明这是衍生版，不要把它说成原版。不要把野的改成温顺的，把大的改成安全的，把有棱角的改成商业上可接受的。
 
 这不是法律限制；它是一条社区约定。违反它的人不会被起诉，只会被标注为“偏离原意”。

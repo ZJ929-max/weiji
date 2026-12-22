@@ -86,8 +86,7 @@ node scripts/check-ideas.mjs
 
 提交即表示你同意：
 
-- 文字内容以 [CC BY-SA 4.0](LICENSE-CONTENT) 开放；
-- 代码以 [MIT](LICENSE) 开放；
+- 文字内容与代码均以 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE) 开放；
 - 你提交的内容是你自己写的，或已经获得允许。
 
 ## 六、本地检查
