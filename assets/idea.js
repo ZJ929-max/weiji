@@ -44,7 +44,7 @@
   function citationOf(idea) {
     var page = window.location.href.split("#")[0];
     return "未济 #" + W.padNumber(idea.number) + "《" + idea.title + "》，ZJ929-max，"
-      + idea.created + "，" + page + "，MITNC-1.0。";
+      + idea.created + "，" + page + "，CC BY-SA 4.0 + No-Claude 附加条款。";
   }
 
   function renderPager(idea, ideas) {

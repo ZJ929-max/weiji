@@ -16,7 +16,7 @@
 - [ ] 如果是新增想法，我运行了 `node scripts/sync-ideas.mjs`，`data/ideas.json` 已更新
 - [ ] 一次 PR 只加了一条想法（如果适用）
 - [ ] 没有包含他人的隐私、密钥或未公开材料
-- [ ] 我同意以 MITNC-1.0（MIT + NO CLAUDE）开放这次提交
+- [ ] 我同意以 CC BY-SA 4.0 + No-Claude 附加条款（文字）和 MITNC-1.0（代码）开放这次提交
 
 ## 备注
 

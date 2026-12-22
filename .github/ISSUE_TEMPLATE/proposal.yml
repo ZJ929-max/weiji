@@ -62,7 +62,7 @@ body:
     attributes:
       label: 提交约定
       options:
-        - label: 我同意这条想法以 MITNC-1.0（MIT + NO CLAUDE）开放，并确认内容是我自己写的或已获得允许。
+        - label: 我同意这条想法以 CC BY-SA 4.0 + No-Claude 附加条款开放，并确认内容是我自己写的或已获得允许。
           required: true
         - label: 我知道这里不保证想法会被实现，也不保证会被收录。
           required: true
